@@ -1,13 +1,13 @@
 <h1 align="center">Clair Obscur Expedition 33 Companion</h1>
 
 <p align="center">
-<a href="https://github.com/abdullahhasan42/clair-obscur-expedition-33-theme"><img src="https://img.shields.io/badge/Get_the-Clair_Obscur_theme-c8963c" alt="Get the theme"></a>
+<a href="https://community.obsidian.md/themes/clair-obscur-expedition-33"><img src="https://img.shields.io/badge/Get_the-Clair_Obscur_theme-c8963c" alt="Get the theme"></a>
 <img src="https://img.shields.io/badge/version-1.0.0-d6283a" alt="Version 1.0.0">
 <img src="https://img.shields.io/badge/Obsidian-1.5.8%2B-7c3aed" alt="Obsidian 1.5.8+">
 <img src="https://img.shields.io/badge/license-MIT-lightgrey" alt="MIT license">
 </p>
 
-<p align="center">The companion for the <a href="https://github.com/abdullahhasan42/clair-obscur-expedition-33-theme">Clair Obscur Expedition 33 theme</a>. Every empty tab becomes a title screen with diamond command tiles after the game's Pictos and skill tree. Saving parries, deleting is the Gommage, and reaching your daily goal is a VICTORY. Three styles: <b>Lumière at night</b>, <b>Gommage</b> and <b>Expedition 33</b>.</p>
+<p align="center">The companion for the <a href="https://community.obsidian.md/themes/clair-obscur-expedition-33">Clair Obscur Expedition 33 theme</a>. Every empty tab becomes a title screen with diamond command tiles after the game's Pictos and skill tree. Saving parries, deleting is the Gommage, and reaching your daily goal is a VICTORY. Three styles: <b>Lumière at night</b>, <b>Gommage</b> and <b>Expedition 33</b>.</p>
 
 <p align="center"><img src="screenshots/showcase.gif" width="100%" alt="Title screens, navigation and the save animations in all three styles"></p>
 <p align="center"><sub>Title screens, clicking and keys through the diamonds, "Parry it!" and the rising Gommage petals.</sub></p>
