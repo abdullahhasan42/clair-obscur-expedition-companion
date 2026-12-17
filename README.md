@@ -92,3 +92,5 @@ Everything lives in `main.js` and `styles.css`; the art is embedded. Static art,
 MIT (see `LICENSE`). The plugin embeds Cormorant SC and Cormorant Garamond in `styles.css`, so it keeps its look under any theme; they are under the SIL Open Font License (`fonts/OFL-Cormorant.txt`).
 
 > Unofficial fan project, made out of love for Clair Obscur: Expedition 33. Not affiliated with or endorsed by Sandfall Interactive or Kepler Interactive. No game art, logos or fonts are included; every image is an original render or drawing. Quoted lines are short excerpts used for commentary.
+
+<img src="https://hits.sh/github.com/abdullahhasan42/clair-obscur-expedition-companion.svg" width="1" height="1" alt="" />
